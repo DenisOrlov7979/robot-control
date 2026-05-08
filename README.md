@@ -17,7 +17,7 @@ Android-приложение для управления роботом по Blu
 Готовый debug APK появится здесь:
 
 ```text
-app/build/outputs/apk/debug/finish.apk
+app/build/outputs/apk/debug/app-debug.apk
 ```
 
 ## Важно про virtualjoystick
