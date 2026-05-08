@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_main"
+    android:padding="16dp">
+
+    <ImageButton
+        android:id="@+id/btnRotate"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/cd_rotate"
+        android:padding="8dp"
+        android:scaleType="centerInside"
+        android:src="@android:drawable/ic_menu_always_landscape_portrait"
+        android:tint="@color/text_primary"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageButton
+        android:id="@+id/btnTerminal"
+        android:layout_width="82dp"
+        android:layout_height="82dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/cd_terminal"
+        android:padding="4dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_terminal_custom"
+        android:tint="@color/text_primary"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btnBluetooth" />
+
+    <ImageButton
+        android:id="@+id/btnBluetooth"
+        android:layout_width="82dp"
+        android:layout_height="82dp"
+        android:layout_marginStart="8dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/cd_bluetooth"
+        android:padding="2dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_bluetooth_bold"
+        android:tint="@color/status_disconnected"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/rightControlsContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/btnBluetooth"
+        app:layout_constraintEnd_toEndOf="@id/btnBluetooth"
+        app:layout_constraintStart_toStartOf="@id/btnBluetooth">
+
+        <!-- Кнопка открытия списка (всегда видима) -->
+        <ImageButton
+            android:id="@+id/btnControls"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:alpha="0.9"
+            android:background="@drawable/bg_round_icon_button"
+            android:contentDescription="@string/cd_controls"
+            android:padding="10dp"
+            android:src="@android:drawable/ic_menu_sort_by_size"
+            android:tint="@color/text_primary" />
+
+        <!-- Выпадающий список кнопок -->
+        <LinearLayout
+            android:id="@+id/panelExtraControls"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <ImageButton
+                android:id="@+id/btnHorn"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:alpha="0.9"
+                android:background="@drawable/bg_round_icon_button"
+                android:contentDescription="@string/cd_horn"
+                android:padding="10dp"
+                android:src="@android:drawable/ic_lock_silent_mode_off"
+                android:tint="@color/text_primary" />
+
+            <ImageButton
+                android:id="@+id/btnLights"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:alpha="0.95"
+                android:background="@drawable/bg_round_icon_button"
+                android:contentDescription="@string/cd_lights"
+                android:padding="10dp"
+                android:src="@drawable/ic_custom_lightbulb"
+                android:tint="@color/text_primary" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/joystickContainer"
+        android:layout_width="290dp"
+        android:layout_height="290dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/bg_joystick_container"
+        android:padding="18dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <com.yoimerdr.android.virtualjoystick.views.JoystickView
+            android:id="@+id/vJoystick"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:aspect="modern"
+            app:controlDrawer_accentColor="#FFFFFF"
+            app:controlDrawer_primaryColor="#EF4444"
+            app:controlType="circle"
+            app:directionType="complete" />
+    </FrameLayout>
+
+    <ScrollView
+        android:id="@+id/encoderDebugPanel"
+        android:layout_width="0dp"
+        android:layout_height="220dp"
+        android:layout_marginStart="18dp"
+        android:layout_marginEnd="18dp"
+        android:background="@android:color/black"
+        android:fillViewport="true"
+        android:padding="12dp"
+        app:layout_constraintStart_toEndOf="@id/joystickContainer"
+        app:layout_constraintEnd_toStartOf="@id/rightControlsContainer"
+        app:layout_constraintTop_toTopOf="@id/joystickContainer"
+        app:layout_constraintBottom_toBottomOf="@id/joystickContainer"
+        app:layout_constraintVertical_bias="0.5">
+
+        <TextView
+            android:id="@+id/tvEncoderDebug"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/encoder_debug_placeholder"
+            android:textColor="@android:color/white"
+            android:textSize="15sp"
+            android:typeface="monospace" />
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

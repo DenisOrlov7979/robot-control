@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">MyApk</string>
+
+    <string name="cd_terminal">Терминал</string>
+    <string name="cd_bluetooth">Bluetooth</string>
+    <string name="cd_rotate">Повернуть экран</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_send">Отправить</string>
+    <string name="cd_controls">Управление</string>
+    <string name="cd_horn">Сигнал</string>
+    <string name="cd_lights">Фары</string>
+
+    <string name="status_disconnected">Отключено</string>
+    <string name="status_connecting">Подключение...</string>
+    <string name="status_connected">Подключено</string>
+
+    <string name="hint_message">Введите сообщение...</string>
+    <string name="messages_log">Журнал сообщений:</string>
+    <string name="terminal_intro">Журнал сообщений:\n\nКоманды терминала: /CIRCLE, /PARTY, /STOP, DRIVE:&lt;throttle&gt;:&lt;steering&gt;\nПример: DRIVE:0.70:0.25\n\n</string>
+    <string name="encoder_debug_placeholder">LEFT dt=0.0ms f=0.0Hz rps=0.00&#10;RIGHT dt=0.0ms f=0.0Hz rps=0.00</string>
+</resources>

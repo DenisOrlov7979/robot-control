@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_main">#020617</color>
+    <color name="bg_surface">#0F172A</color>
+    <color name="bg_surface_2">#111827</color>
+    <color name="bg_terminal">#020617</color>
+
+    <color name="text_primary">#E5E7EB</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="accent_red">#EF4444</color>
+    <color name="accent_red_dark">#B91C1C</color>
+    <color name="accent_blue">#3B82F6</color>
+    <color name="accent_green">#22C55E</color>
+    <color name="accent_yellow">#FACC15</color>
+    <color name="accent_orange">#F59E0B</color>
+
+    <color name="status_disconnected">#EF4444</color>
+    <color name="status_connecting">#FACC15</color>
+    <color name="status_connected">#22C55E</color>
+
+    <color name="terminal_user">#60A5FA</color>
+    <color name="terminal_arduino">#4ADE80</color>
+    <color name="terminal_system">#94A3B8</color>
+</resources>
